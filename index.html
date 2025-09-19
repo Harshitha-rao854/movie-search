@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search</title>
+    <link rel="stylesheet" href="./output.css">
+</head>
+<body class="bg-neutral-900">
+    <div class="w-[680px] text-center mx-auto mt-9">
+        <div class="w-8 mx-auto">
+            <svg focusable="false" viewBox="225 0 552 1000" aria-hidden="true" data-uia="n-logo"><defs><radialGradient id=":r0:-a" r="75%" gradientTransform="matrix(.38 0 .5785 1 .02 0)"><stop offset="60%" stop-opacity=".3"></stop><stop offset="90%" stop-opacity=".05"></stop><stop offset="100%" stop-opacity="0"></stop></radialGradient></defs><path d="M225 0v1000c60-8 138-14 198-17V0H225" fill="#b1060e"></path><path d="M579 0v983c71 3 131 9 198 17V0H579" fill="#b1060e"></path><path d="M225 0v200l198 600V557l151 426c76 3 136 9 203 17V800L579 200v240L423 0H225" fill="url(#:r0:-a)"></path><path d="M225 0l349 983c76 3 136 9 203 17L423 0H225" fill="#e50914"></path></svg>
+        </div>
+        <h1 class="text-3xl mt-5 font-bold text-neutral-200">Search unlimited movies, TV shows and more</h1>
+        <p class="text-xl text-neutral-400">Ready to watch? Enter your email to create or restart your membership.</p>
+        <div class="mt-4 flex">
+            <input type="text" id="inputMovie" placeholder="Search Movies...." class="text-white w-[calc(80%)] px-4 py-3 rounded-bl-xl rounded-tl-xl bg-neutral-700 focus:outline-none focus:bg-neutral-600">
+            <button onclick="search()" class="bg-red-800 cursor-pointer w-[calc(20%)] rounded-br-xl rounded-tr-xl hover:bg-red-600">Search Movie</button>
+        </div>
+
+        <div class="mt-7 flex justify-center gap-10 w-[calc(100%)]">
+            <div class="w-[calc(60%)]">
+                <h1 id="title" class="text-white text-2xl font-bold"></h1>
+                <p id="genre" class="text-white text-lg"></p>
+                <div class="text-left mt-4">
+                    <p id="year" class="text-white text-sm"></p>
+                    <p id="year" class="text-white text-sm"></p>
+                    <p id="rated" class="text-white text-sm"></p>
+                    <p id="released" class="text-white text-sm"></p>
+                    <p id="director" class="text-white text-sm"></p>
+                    <p id="writer" class="text-white text-sm"></p>
+                    <p id="actors" class="text-white text-sm"></p>
+                    <p id="language" class="text-white text-sm"></p>
+                    <p id="awards" class="text-white text-sm"></p>
+                    <p id="imdbRating" class="text-white text-sm"></p>
+                 </div>
+            </div>
+            <div class="relative w-[calc(40%)]">
+                <img id="poster" class="rounded-xl shrink-0" alt="">
+                <div class="absolute top-2 left-2 px-4 rounded-2xl bg-amber-100 font-bold" id="watch">
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
